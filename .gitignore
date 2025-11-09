@@ -1,0 +1,70 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.ide.log
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Environment and secrets
+.env
+.env.*.local
+.env.local
+
+# Logs, coverage and temp
+logs/
+*.log
+coverage/
+*.lcov
+tmp/
+temp/
+dist/
+build/
+out/
+
+# Archives and packages
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+
+# Misc
+*.swp
+*.swo
+*.bak
+*.tmppyc
